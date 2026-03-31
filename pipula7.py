@@ -1,0 +1,13 @@
+def menu():
+    while True:
+        op = int(input('MENU\n 1 - Soma \n2 - Média \n3 - Sair'))
+        if op == 3:
+            break
+        n1 = float(input('N1: '))
+        n2 = float(input('N2: '))
+        if op == 1:
+            print(f'Soma {n1} + {n2} = {(n1+n2)/2}')
+        else:
+            print("opção errada")
+            
+            menu()
